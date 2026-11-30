@@ -1,0 +1,31 @@
+metric,baseline_source,baseline_value,recomputed_value,signed_drift,comparison,tolerance,status,expected,actual,diff
+ytdSummary.totalCharts,baseline_metrics_v3.json,9199617,13358329,4158712,BIT_FOR_BIT,0,DRIFT,9199617,13358329,4158712
+ytdSummary.totalHours,baseline_metrics_v3.json,2624967,3709570,1084603,BIT_FOR_BIT,0,DRIFT,2624967,3709570,1084603
+ytdSummary.avgCPH,baseline_metrics_v3.json,3.5,3.6,0.10000000000000009,BIT_FOR_BIT,0,DRIFT,3.5,3.6,0.10000000000000009
+quarter.goal,baseline_metrics_v3.json,4036365,4752511,716146,BIT_FOR_BIT,0,DRIFT,4036365,4752511,716146
+quarter.actual,baseline_metrics_v3.json,1679140,2627264,948124,BIT_FOR_BIT,0,DRIFT,1679140,2627264,948124
+quarter.cph,baseline_metrics_v3.json,2.9,4.2,1.3000000000000003,BIT_FOR_BIT,0,DRIFT,2.9,4.2,1.3000000000000003
+quarter.monthSummary[2026-07].actual,baseline_metrics_v3.json,1055787,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1055787,<absent from dashboard>,
+quarter.monthSummary[2026-07].goal,baseline_metrics_v3.json,1234605,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1234605,<absent from dashboard>,
+quarter.monthSummary[2026-08].actual,baseline_metrics_v3.json,623353,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,623353,<absent from dashboard>,
+quarter.monthSummary[2026-08].goal,baseline_metrics_v3.json,1330876,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1330876,<absent from dashboard>,
+quarter.monthSummary[2026-09].actual,baseline_metrics_v3.json,0,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,0,<absent from dashboard>,
+quarter.monthSummary[2026-09].goal,baseline_metrics_v3.json,1470884,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1470884,<absent from dashboard>,
+quarter.monthSummary[2026-10].actual,baseline_metrics_v3.json,<absent from baseline>,1537913,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1537913,
+quarter.monthSummary[2026-10].goal,baseline_metrics_v3.json,<absent from baseline>,1780402,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1780402,
+quarter.monthSummary[2026-11].actual,baseline_metrics_v3.json,<absent from baseline>,1089351,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1089351,
+quarter.monthSummary[2026-11].goal,baseline_metrics_v3.json,<absent from baseline>,1730213,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1730213,
+quarter.monthSummary[2026-12].actual,baseline_metrics_v3.json,<absent from baseline>,0,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,0,
+quarter.monthSummary[2026-12].goal,baseline_metrics_v3.json,<absent from baseline>,1241896,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1241896,
+months[2026-07].pace.mtdActual,baseline_metrics_v3.json,1055787.0,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1055787.0,<absent from dashboard>,
+months[2026-07].pace.goal,baseline_metrics_v3.json,1234605,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1234605,<absent from dashboard>,
+months[2026-08].pace.mtdActual,baseline_metrics_v3.json,623353.0,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,623353.0,<absent from dashboard>,
+months[2026-08].pace.goal,baseline_metrics_v3.json,1330876,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1330876,<absent from dashboard>,
+months[2026-09].pace.mtdActual,baseline_metrics_v3.json,0,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,0,<absent from dashboard>,
+months[2026-09].pace.goal,baseline_metrics_v3.json,1470884,<absent from dashboard>,,BIT_FOR_BIT,0,DRIFT,1470884,<absent from dashboard>,
+months[2026-10].pace.mtdActual,baseline_metrics_v3.json,<absent from baseline>,1537913.0,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1537913.0,
+months[2026-10].pace.goal,baseline_metrics_v3.json,<absent from baseline>,1780402,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1780402,
+months[2026-11].pace.mtdActual,baseline_metrics_v3.json,<absent from baseline>,1089351.0,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1089351.0,
+months[2026-11].pace.goal,baseline_metrics_v3.json,<absent from baseline>,1730213,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1730213,
+months[2026-12].pace.mtdActual,baseline_metrics_v3.json,<absent from baseline>,0,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,0,
+months[2026-12].pace.goal,baseline_metrics_v3.json,<absent from baseline>,1241896,,BIT_FOR_BIT,0,DRIFT,<absent from baseline>,1241896,

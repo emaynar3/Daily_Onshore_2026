@@ -1,0 +1,64 @@
+{
+  "ytdSummary": {
+    "totalCharts": 4419120,
+    "totalHours": 1306397,
+    "avgCPH": 3.38
+  },
+  "quarter": {
+    "key": "2026-Q2",
+    "goal": 4808132,
+    "actual": 867283,
+    "cph": 4.31,
+    "monthSummary": [
+      {
+        "monthKey": "2026-04",
+        "label": "April 2026",
+        "goal": 1478908,
+        "actual": 867283,
+        "pct": 0.5864347207534207,
+        "isPast": false,
+        "isCurrent": true
+      },
+      {
+        "monthKey": "2026-05",
+        "label": "May 2026",
+        "goal":  1539890 ,
+        "actual": 0,
+        "pct": 0.0,
+        "isPast": false,
+        "isCurrent": false
+      },
+      {
+        "monthKey": "2026-06",
+        "label": "June 2026",
+        "goal": 1594923,
+        "actual": 0,
+        "pct": 0.0,
+        "isPast": false,
+        "isCurrent": false
+      }
+    ]
+  },
+  "monthsMTD": [
+    {
+      "monthKey": "2026-04",
+      "mtdActual": 867283.0,
+      "goal": 1478908
+    },
+    {
+      "monthKey": "2026-05",
+      "mtdActual": 0,
+      "goal": 1539890
+    },
+    {
+      "monthKey": "2026-06",
+      "mtdActual": 0,
+      "goal": 1594923
+    }
+  ],
+  "metadata": {
+    "dataThrough": "2026-04-23",
+    "currentMonth": "2026-04",
+    "quarterKey": "2026-Q2"
+  }
+}

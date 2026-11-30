@@ -1,0 +1,180 @@
+{
+  "asOf": "2026-11-25",
+  "candidateKeyUnique": true,
+  "canonicalKeyFields": [
+    "Source",
+    "Coding_Type",
+    "Client",
+    "Project_Year",
+    "Segment",
+    "Review_Type",
+    "Month"
+  ],
+  "dimensions": {
+    "client": {
+      "distinctValues": 45,
+      "valueCounts": {
+        "AETNA": 27,
+        "ALAMEDA ALLIANCE FOR HEALTH": 2,
+        "ANTOOA": 3,
+        "BCBS_TN": 1,
+        "BLUE CROSS BLUE SHIELD OF MN": 4,
+        "CAREOREGON": 11,
+        "CARESOURCE": 30,
+        "CCA": 17,
+        "CENTENE": 11,
+        "CIGNA": 10,
+        "ELDERPLAN": 8,
+        "FIDELIS CARE": 3,
+        "FL BLUE": 2,
+        "HCP-CO": 1,
+        "HEALTH NEW ENGLAND": 2,
+        "HEALTH PLAN SAN MATEO": 3,
+        "HEALTHFIRST": 9,
+        "HEALTHTEAM_ADV": 21,
+        "HMSA": 3,
+        "HORIZON": 6,
+        "HUMANA": 14,
+        "MASS GENERAL BRIGHAM HP": 5,
+        "MEDICAL MUTUAL_OH": 6,
+        "MEDICA_HP": 1,
+        "MEDIGOLD": 11,
+        "METROPLUS HEALTH PLAN": 15,
+        "MOLINA": 8,
+        "NEW WEST": 2,
+        "OC-AZ": 28,
+        "OC-GA": 18,
+        "OC-MO": 5,
+        "OC-OR": 2,
+        "OC-TN": 5,
+        "OPTUM AT HOME": 39,
+        "PARAMOUNT": 3,
+        "PMGSJ": 1,
+        "RIVERSIDE": 2,
+        "SENIOR COMMUNITY CARE": 1,
+        "TUFTS": 6,
+        "UHC": 6,
+        "UHC C-S": 74,
+        "UHC M-R": 54,
+        "VILLAGECARE": 1,
+        "WELLSENSE": 7,
+        "WLP": 23
+      }
+    },
+    "codingType": {
+      "distinctValues": 3,
+      "valueCounts": {
+        "1AIER": 40,
+        "FTC": 371,
+        "SLR": 100
+      }
+    },
+    "month": {
+      "distinctValues": 11,
+      "valueCounts": {
+        "2026-01": 2,
+        "2026-02": 12,
+        "2026-03": 28,
+        "2026-04": 45,
+        "2026-05": 52,
+        "2026-06": 63,
+        "2026-07": 57,
+        "2026-08": 63,
+        "2026-09": 66,
+        "2026-10": 63,
+        "2026-11": 60
+      }
+    },
+    "projectYear": {
+      "distinctValues": 3,
+      "valueCounts": {
+        "2025": 16,
+        "2026": 489,
+        "2027": 6
+      }
+    },
+    "reviewType": {
+      "distinctValues": 3,
+      "valueCounts": {
+        "HCR": 103,
+        "IOA": 221,
+        "PHY": 187
+      }
+    },
+    "segment": {
+      "distinctValues": 3,
+      "valueCounts": {
+        "ACA": 48,
+        "MCAID": 68,
+        "MCARE": 395
+      }
+    },
+    "source": {
+      "distinctValues": 2,
+      "valueCounts": {
+        "AIER": 40,
+        "Blind_Review": 471
+      }
+    }
+  },
+  "exceptionCountsBySeverity": {
+    "P2": 2,
+    "P3": 510
+  },
+  "fieldCount": 12,
+  "fieldNames": [
+    "Source",
+    "Vendor",
+    "Coding_Type",
+    "Client",
+    "Project_Year",
+    "Segment",
+    "Review_Type",
+    "Month",
+    "Total_Valid",
+    "Total_Accuracy_Den",
+    "Total_Missed",
+    "Total_Completeness_Den"
+  ],
+  "inputSnapshotSha256": "e172f515f9134a5c3c75ff114ae84615520b3448232397cd5afff863dd35a44a",
+  "metrics": {
+    "Accuracy": {
+      "authorizationState": "PENDING_QR_D01_D02",
+      "denominator": 1784603,
+      "eligibleCells": 510,
+      "excludedCells": 1,
+      "numerator": 1564669,
+      "rate": 0.8767602654483938
+    },
+    "Completeness": {
+      "authorizationState": "PENDING_QR_D01_D02",
+      "denominator": 1874181,
+      "eligibleCells": 510,
+      "excludedCells": 1,
+      "numerator": 1564669,
+      "rate": 0.83485479790906
+    }
+  },
+  "rawRowCount": 511,
+  "resultCellCount": 511,
+  "sourceCodingTypeIsFunctional": false,
+  "sourceCodingTypeObservedCombinations": {
+    "AIER": [
+      "1AIER"
+    ],
+    "Blind_Review": [
+      "FTC",
+      "SLR"
+    ]
+  },
+  "supportStates": {
+    "Accuracy": {
+      "ELIGIBLE": 510,
+      "NO_ELIGIBLE_ACCURACY_UNITS": 1
+    },
+    "Completeness": {
+      "ELIGIBLE": 510,
+      "NO_ELIGIBLE_COMPLETENESS_UNITS": 1
+    }
+  }
+}

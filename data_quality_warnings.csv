@@ -1,0 +1,6 @@
+source_file,check,key,severity,detail,Check_Name,Affected_Rows,Affected_Charts,Affected_Months,Assigned_Value,DQ_Status,Issue_Type,Dimension,Received_Value,Recommended_Action
+Onshore_Commitments_v2.xlsx,commitment_percentage_invalid,204,WARN,"204 commitment row(s) have invalid/missing Pct_Onshore; display metadata only under D-02, so commitment volume was not scaled",,,,,,,,,,
+Onshore_Commitments_v2.xlsx,duplicate_active_commitment_grain,58,INFO,58 active grain(s) contain multiple commitment rows; expectation was deduplicated at StandardizedClient|Segment|Program_Bucket and row IDs remain auditable,,,,,,,,,,
+Daily_Onshore_2026.csv,actuals_without_active_commitment,38,INFO,38 historical actual-production grain(s) have no active commitment; retained as informational diagnostics only,,,,,,,,,,
+Open_Inventory_MRM.csv,active_commitment_inventory_miss,19,WARN,19 active positive onshore commitment grain(s) have no matching inventory as of 2026-11-25,,,,,,,,,,
+Open_Inventory_MRM.csv,inventory_without_active_commitment,3,INFO,"3 current inventory grain(s) have no active commitment, carrying 3,125 open unit(s). Largest: UHC MD / MCAID / Chart_Review=3,002; Centene / ACA / RADV=122; UHC E-I / ACA / IOA=1",,,,,,,,,,

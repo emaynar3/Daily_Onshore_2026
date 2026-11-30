@@ -1,0 +1,2 @@
+Segment,Raw_Client,Std_Client,Source,Review_Case,Coding_Type,Charts,Minutes,Pct_of_Segment_Min,Match_Level,Level_Meaning,Borrowed_Goal,Borrowed_Averaged_From,Averaged_On_Fields,Missing_Goal_Row_To_Add,Severity
+MCAID,UHC C-S MS,UHC MS,MRM,IOA,FTC,1,94,0.0,L2,drops Coding_Type + Review_Case,5.2,,Client + Source + Segment,UHC C-S MS | MRM | MCAID | IOA | FTC,POOR (blends the client's other review cases together)

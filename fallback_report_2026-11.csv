@@ -1,0 +1,2 @@
+Segment,Raw_Client,Std_Client,Source,Review_Case,Coding_Type,Charts,Minutes,Pct_of_Segment_Min,Match_Level,Level_Meaning,Borrowed_Goal,Borrowed_Averaged_From,Averaged_On_Fields,Missing_Goal_Row_To_Add,Severity
+MCARE,Senior Community Care,Senior Community Care,MRM,Chart_Review,2AIER,1,1,0.0,L1,drops Coding_Type,7.11,"11.8, 12.5, 2.05, 7.2, 2.0",Client + Source + Segment + Review_Case,Senior Community Care | MRM | MCARE | Chart_Review | 2AIER,"OK (same client + review case, different coding type)"
