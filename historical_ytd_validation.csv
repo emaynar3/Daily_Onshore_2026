@@ -1,2 +1,0 @@
-Project_Year,Period_Start,Period_End,YTD_Charts,YTD_Goal_Charts,YTD_Chart_Variance,YTD_Chart_Variance_Pct,YTD_Productive_Minutes,YTD_Actual_CPH,YTD_Blended_Goal_CPH,YTD_CPH_Variance,YTD_Goal_Coverage_Pct,Goal_Source
-2026,2026-01-01,2026-11-24,13358329.000000,14561002.619048,-1202673.619048,-0.082596,222574219.103363,3.601045,4.148695,-0.547650,1.000000,Quarterly_Goals.csv monthly operational goals; latest partial month time-phased by elapsed/total Monday-Friday working days; CY26_CPH_Goals.xlsx L0-L5 resolved goals for productive-minutes-weighted CPH

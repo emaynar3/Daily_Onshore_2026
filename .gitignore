@@ -1,0 +1,23 @@
+# Data Sources (input data, refreshed regularly)
+Data_Source/
+
+# Generated Output Files
+Onshore_Monthly_Tracker.html
+*.csv
+
+# Cache Files
+_pycache_/
+**/__pycache__/
+*.pyc
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Excel/Office
+*.xlsx
+*.xls
