@@ -25,7 +25,7 @@ CONN_STR = (
 # PATHS
 # -----------------------------
 QUERY_DIR = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_DIR = os.path.join(os.path.dirname(QUERY_DIR), "Data_Source")
+OUTPUT_DIR = r"C:\Users\emaynar3\OneDrive - UHG\Koppula, Ashwini's files - Daily_Onshore_2026\Data_Source"
 HISTORY_FILE = os.path.join(QUERY_DIR, "query_runtime_history.json")
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)

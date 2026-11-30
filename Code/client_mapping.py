@@ -29,8 +29,52 @@ STATUS_EXISTING = "EXISTING"
 STATUS_CASE_RESOLVED = "CASE_RESOLVED"
 
 
+class CaseInsensitiveMapping(dict):
+    """RawClient dict whose lookups fall back to a strip+casefold match.
+
+    Exact keys always win, so rows that exist today resolve byte-identically
+    (including the last-row-wins behavior of conflicting duplicates). Only a
+    raw value with no exact key falls back to the normalized index, which is
+    what lets a single mapping row cover `Aetna`, `AETNA` and `aetna`.
+    Iteration and items() still expose the stored RawClient keys only.
+    """
+
+    def __init__(self, *args, **kwargs):
+        super().__init__()
+        self._norm: dict[str, dict] = {}
+        for key, value in dict(*args, **kwargs).items():
+            self[key] = value
+
+    def __setitem__(self, key, value):
+        super().__setitem__(key, value)
+        self._norm[_norm_client(key)] = value
+
+    def _resolve(self, key):
+        if key in self.keys():
+            return super().__getitem__(key)
+        if isinstance(key, str):
+            return self._norm.get(_norm_client(key))
+        return None
+
+    def get(self, key, default=None):
+        entry = self._resolve(key)
+        return default if entry is None else entry
+
+    def __getitem__(self, key):
+        entry = self._resolve(key)
+        if entry is None:
+            raise KeyError(key)
+        return entry
+
+    def __contains__(self, key):
+        return self._resolve(key) is not None
+
+
 def load_mapping(path: str | Path) -> dict:
     """Load Client_Mapping.csv into a dict keyed on RawClient.
+
+    Lookups on the returned mapping are case-insensitive (see
+    CaseInsensitiveMapping), so one row per client is enough.
 
     Phase 5.5: RawClient, StandardizedClient, and Group are all
     `.strip()`-trimmed at load time so trailing/leading whitespace in the
@@ -50,7 +94,7 @@ def load_mapping(path: str | Path) -> dict:
         }
     """
     path = Path(path)
-    mapping: dict[str, dict] = {}
+    mapping = CaseInsensitiveMapping()
     with open(path, "r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         for row in reader:
